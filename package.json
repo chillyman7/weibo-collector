@@ -1,0 +1,12 @@
+{
+  "name": "weibo-collector",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/collector.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
